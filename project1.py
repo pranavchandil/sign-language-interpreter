@@ -16,7 +16,7 @@ from mediapipe.framework.formats import landmark_pb2
 latest_result = None
 result_lock = threading.Lock()
 speech_queue = queue.Queue()
-# Speaker thread new function (pywin32 ke saath)
+# Speaker thread new function 
 def speaker_thread_function():
     """words out from queue"""
     pythoncom.CoInitialize()
